@@ -1,4 +1,4 @@
-#House Price Prediction & Real Estate Analytics
+# House Price Prediction & Real Estate Analytics
 
 This project aims to predict house prices using machine learning by analyzing factors such as income level, property age, location, neighborhood population, and housing characteristics.
 
